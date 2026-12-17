@@ -1,0 +1,9 @@
+{
+  "id": "constellation-cosmos",
+  "name": "Constellation Cosmos",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Shows the vault as a galaxy: a black hole at the centre, every note a constellation, every heading a star. Fantasy night-sky theme: a vortex at the centre, zodiac constellations, gold-thread links.",
+  "author": "Matthew Komiske",
+  "isDesktopOnly": false
+}
